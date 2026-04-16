@@ -1,0 +1,134 @@
+.main {
+  display: flex;
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: #f0ede6;
+  position: relative;
+}
+
+.main__sidebar {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  flex-shrink: 0;
+  z-index: 30;
+  transition:
+    width 0.35s ease,
+    transform 0.35s ease,
+    opacity 0.35s ease;
+}
+
+.main__sidebar.open {
+  width: 330px;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.main__sidebar.closed {
+  width: 0;
+  opacity: 0;
+  overflow: hidden;
+  transform: translateX(-24px);
+}
+
+.main__overlay {
+  display: none;
+}
+
+.main-content {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  background: #0a0a0a;
+}
+
+.main-content__toggle {
+  position: fixed;
+  top: 22px;
+  left: 22px;
+  z-index: 50;
+  width: 48px;
+  height: 48px;
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  background: rgba(10, 10, 10, 0.78);
+  backdrop-filter: blur(12px);
+  color: #f0ede6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    background 0.25s ease;
+}
+
+.main-content__toggle:hover {
+  color: #c9b6ff;
+  border-color: rgba(201, 182, 255, 0.32);
+  transform: translateY(-1px);
+}
+
+.content {
+  width: 100%;
+}
+
+.back-to-top-button {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 50;
+  width: 48px;
+  height: 48px;
+  border: none;
+  border-radius: 50%;
+  background: #f0ede6;
+  color: #0a0a0a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.28);
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+
+.back-to-top-button:hover {
+  background: #c9b6ff;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 992px) {
+  .main__sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 320px;
+    max-width: 88vw;
+    background: #0a0a0a;
+    box-shadow: 20px 0 40px rgba(0, 0, 0, 0.35);
+  }
+
+  .main__sidebar.open {
+    width: 320px;
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  .main__sidebar.closed {
+    width: 320px;
+    transform: translateX(-100%);
+    opacity: 1;
+  }
+
+  .main__overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 20;
+  }
+}

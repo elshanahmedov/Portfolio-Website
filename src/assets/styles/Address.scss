@@ -1,0 +1,77 @@
+.ad {
+  font-family: "DM Sans", sans-serif;
+  min-height: 100vh;
+  background: #0a0a0a;
+  color: #f0ede6;
+  padding: 4rem 0;
+}
+
+.ad-inner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.ad-header {
+  margin-bottom: 2rem;
+}
+
+.ad-label {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  color: rgba(240, 237, 230, 0.4);
+}
+
+.ad-title {
+  font-family: "Syne", sans-serif;
+  font-weight: 800;
+  font-size: clamp(2.4rem, 7vw, 4.8rem);
+}
+
+.ad-accent {
+  color: #c9b6ff;
+}
+
+.ad-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+
+  @media (max-width: 700px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ad-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 1.25rem;
+
+  background: rgba(255, 255, 255, 0.03);
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+
+  border-radius: 10px;
+
+  transition: 0.25s ease;
+}
+
+.ad-item:hover {
+  border-color: rgba(201, 182, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.ad-item svg {
+  font-size: 22px;
+  color: #c9b6ff;
+}
+
+.ad-item a {
+  color: rgba(240, 237, 230, 0.75);
+  text-decoration: none;
+}
+
+.ad-item a:hover {
+  color: #c9b6ff;
+}

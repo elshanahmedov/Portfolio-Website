@@ -1,0 +1,133 @@
+{
+  "name": "Elshan Ahmadov",
+  "headline": "IT Student · QA Tester · Problem Solver",
+  "location": "Warsaw, Poland",
+  "cvUrl": "/CV.pdf",
+  "about": [
+    "My name is Elshan Ahmadov, and I am a Bachelor of Information Technology student at Vistula University.",
+    "I have a strong foundation in practical problem-solving and I am motivated to gain hands-on experience in a professional environment.",
+    "I am passionate about technology, software quality, teamwork, and building practical digital solutions that create real value.",
+    "I am especially interested in web design, software testing, and continuous professional growth."
+  ],
+  "education": [
+    {
+      "date": "2022 — Present",
+      "title": "Vistula University",
+      "text": "Bachelor in Computer Science — Information Technology"
+    }
+  ],
+  "experience": [
+    {
+      "date": "August 2025 — January 2026",
+      "title": "Toormate MMC",
+      "subtitle": "Driver / Driver Operator",
+      "text": "Worked with a travel and tourism company providing transportation services for tourists. Responsible for safe and punctual driving for tours, airport transfers, and sightseeing trips. Delivered professional customer service, assisted tourists as needed, and maintained vehicle cleanliness, safety, and compliance with traffic regulations."
+    },
+    {
+      "date": "July 2025 — October 2025",
+      "title": "TestPark LLC",
+      "subtitle": "QA Testing Intern (remote)",
+      "text": "Conducted manual game/software testing to identify bugs and usability issues. Documented and reported defects with clear reproduction steps. Assisted in regression testing and quality verification."
+    },
+    {
+      "date": "October 2024 — July 2025",
+      "title": "Dostlar Lounge Cafe Warsaw",
+      "subtitle": "Customer Service Associate",
+      "text": "Provided friendly and professional customer service in a fast-paced lounge environment. Assisted guests with orders and ensured a positive dining experience. Maintained cleanliness and organization of service areas. Worked effectively as part of a team to support daily operations."
+    }
+  ],
+  "skills": [
+    "Manual Testing",
+    "Bug Reporting",
+    "Regression Testing",
+    "Test Case Writing",
+    "HTML",
+    "CSS",
+    "JavaScript (Basic)",
+    "React (Basic)",
+    "Git & GitHub",
+    "Responsive Web Design",
+    "Web UI Testing",
+    "Problem Solving",
+    "Critical Thinking",
+    "Teamwork",
+    "Communication",
+    "Time Management",
+    "Meeting Deadlines",
+    "Creativity",
+    "Leadership",
+    "Organized"
+  ],
+  "languages": [
+    {
+      "name": "Azerbaijani",
+      "level": "Native"
+    },
+    {
+      "name": "Turkish",
+      "level": "Advanced"
+    },
+    {
+      "name": "English",
+      "level": "Advanced"
+    },
+    {
+      "name": "Russian",
+      "level": "Pre-Intermediate"
+    }
+  ],
+  "contact": {
+    "phone": "+48 732 918 772",
+    "email": "elshanahmadov77@outlook.com",
+    "linkedin": "https://linkedin.com",
+    "github": "https://github.com/elshanahmedov",
+    "facebook": "https://facebook.com",
+    "twitter": "https://twitter.com"
+  },
+  "projects": [
+    {
+      "title": "Hospital App",
+      "category": "code",
+      "image": "https://cdn.dribbble.com/userupload/4269610/file/original-05848141d34f3b86d1a2ab8d45e88fb7.png?resize=400x0",
+      "description": "A hospital management web application focused on organizing patient-related workflows with a clean and practical interface.",
+      "url": "https://github.com/ibrhmvamin/HospitalApp",
+      "tags": ["React", "Web App", "Healthcare"]
+    },
+    {
+      "title": "Personal Portfolio",
+      "category": "ui",
+      "image": "https://cdn.dribbble.com/userupload/13678195/file/original-93399428a28cabc76bb086160c4a4873.jpg?resize=400x0",
+      "description": "A modern personal portfolio website designed to present profile, experience, skills, and projects in a professional way.",
+      "url": "https://github.com/elshanahmedov",
+      "tags": ["Portfolio", "SCSS", "Responsive"]
+    },
+    {
+      "title": "Music App",
+      "category": "code",
+      "image": "https://cdn.shopify.com/app-store/listing_images/a82167e02b45cadf681efc6c17c35f3a/icon/CMmMjb30lu8CEAE=.jpg",
+      "description": "A music application project built with a focus on user interaction, media experience, and development workflow.",
+      "url": "https://github.com/ibrhmvamin/MusicApp-DevOps",
+      "tags": ["Music", "DevOps", "Frontend"]
+    },
+    {
+      "title": "Netflix Clone",
+      "category": "ui",
+      "image": "https://cdn.dribbble.com/userupload/33204344/file/original-0d8980445f67b2406bf179c359c36901.png?resize=400x0",
+      "description": "A Netflix-inspired frontend project that recreates a cinematic streaming interface with modern layout and styling.",
+      "url": "https://github.com/ibrhmvamin/NetflixProject-front",
+      "tags": ["Netflix Clone", "UI", "Frontend"]
+    }
+  ],
+  "tags": [
+    "WARSAW",
+    "IT STUDENT",
+    "QA TESTING",
+    "WEB DESIGN",
+    "FRONTEND",
+    "MANUAL TESTING",
+    "BUG REPORTING",
+    "RESPONSIVE DESIGN",
+    "TEAMWORK",
+    "PROBLEM SOLVING"
+  ]
+}
